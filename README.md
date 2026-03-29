@@ -16,7 +16,7 @@
 
 ### Тестирование
 
-
+<img width="412" height="203" alt="image" src="https://github.com/user-attachments/assets/8c1b575d-1fc6-4378-9069-e91c8ff463ae" />
 
 ## Задача 2
 
@@ -34,7 +34,7 @@
 
 ### Тестирование
 
-
+<img width="143" height="141" alt="image" src="https://github.com/user-attachments/assets/b2ea9638-f33b-4a67-8509-14f725bc0e86" />
 
 ## Задача 3
 
@@ -55,7 +55,7 @@
 
 ### Тестирование
 
-
+<img width="308" height="147" alt="image" src="https://github.com/user-attachments/assets/6087952e-86cb-439c-95b4-821df6edbbf1" />
 
 ## Задача 4
 
@@ -79,5 +79,6 @@
 
 ### Тестирование
 
+<img width="358" height="213" alt="image" src="https://github.com/user-attachments/assets/5734af73-f20d-4b89-9c1c-97b9fb2e8ead" />
 
 
